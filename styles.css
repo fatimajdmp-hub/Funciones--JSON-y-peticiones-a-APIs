@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #abf8f8; 
+}
+
+.tarjeta {
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 35px;
+    border-radius: 30px;
+    width: 380px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    color: black;
+}
+
+.buscador {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    background: #ffffff;
+    border: none;
+    border-radius: 15px;
+    width: 55px;
+    transition: 0.3s;
+}
+
+button:hover { 
+    background: #ffdada; 
+}
+
+#iconoClima {
+    width: 180px;
+    border-radius: 20px; 
+    margin: 15px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#temp { 
+    font-size: 75px; 
+    margin: 0; 
+    font-weight: bold; 
+}
+
+#ciudad { 
+    font-size: 35px; 
+    margin: 0; 
+    font-weight: 300; 
+}
+
+#detalles {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    background: rgba(0, 0, 0, 0.1); 
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.bloque { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+.bloque img { 
+    width: 35px; 
+    border-radius: 8px; 
+}
+
+.bloque p { 
+    margin: 0; 
+    font-size: 18px; 
+    font-weight: bold; 
+}
+
+.bloque span { 
+    font-size: 12px; 
+    opacity: 0.8; 
+}
+
+#CiuError { 
+    display: none; 
+    color: #fff; 
+    background: #ff4b2b; 
+    padding: 10px; 
+    border-radius: 10px; 
+}
+#contenedorClima { 
+    display: none; 
+}

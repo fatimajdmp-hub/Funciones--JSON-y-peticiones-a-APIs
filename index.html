@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiempo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor-app">
+        <main class="tarjeta">
+            <section class="buscador">
+                <input type="text" id="entradaCiudad" placeholder="Busca tu ciudad..." spellcheck="false">
+                <button id="botonBuscar">
+                    <img src="./img/lupa.png" width="25px">
+                </button>
+            </section>
+
+            <p id="CiuError">Ciudad no encontrada</p>
+
+            <section id="contenedorClima">
+                <div class="clima-principal">
+                    <img id="iconoClima" src="./img/lluvia.jpeg" alt="Clima">
+                    <h1 id="temp">22ºC</h1>
+                    <h2 id="ciudad">Madrid</h2>
+                </div>
+
+                <div id="detalles">
+                    <div class="bloque">
+                        <img src="./img/humedad.jpg">
+                        <div>
+                            <p id="humedad">50%</p>
+                            <span>Humedad</span>
+                        </div>
+                    </div>
+                    <div class="bloque">
+                        <img src="./img/viento.jpg">
+                        <div>
+                            <p id="velocidadViento">15 Km/h</p>
+                            <span>Viento</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
